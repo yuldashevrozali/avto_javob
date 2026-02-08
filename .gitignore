@@ -1,0 +1,49 @@
+# ======================
+# ENV & SECRETS
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# NODE
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# TELEGRAM / SESSIONS
+# ======================
+*.session
+*.session-journal
+
+# ======================
+# BUILD / CACHE
+# ======================
+dist/
+build/
+.cache/
+.tmp/
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# EDITORS
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# LOGS
+# ======================
+logs/
+*.log
